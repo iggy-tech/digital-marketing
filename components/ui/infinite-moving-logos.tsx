@@ -2,7 +2,6 @@
 
 import { cn } from "@/lib/utils";
 import React, { useEffect, useState } from "react";
-import Image from "next/image";
 
 export const InfiniteMovingLogos = ({
   items,
@@ -99,11 +98,9 @@ export const InfiniteMovingLogos = ({
             key={item.name}
           >
             <div>
-              <Image
+              <img
                 src={item.logo}
                 alt={item.name}
-                width={10000}
-                height={10000}
                 className="
                 w-40
                 md:w-60

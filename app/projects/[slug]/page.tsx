@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
 import ReactMarkdown from 'react-markdown';
 
@@ -32,11 +31,9 @@ export default function ProjectPage({ params }: PageProps) {
         <h1 className="text-4xl font-bold mb-6">{project.title}</h1>
         
         <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-          <Image
+          <img
             src={project.imageUrl}
             alt={project.title}
-            width={1200}
-            height={630}
             className="w-full object-cover h-[400px]"
           />
           
@@ -68,11 +65,9 @@ export default function ProjectPage({ params }: PageProps) {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                   {project.additionalImages.map((image, index) => (
                     <div key={index} className="bg-gray-50 rounded-lg overflow-hidden">
-                      <Image
+                      <img
                         src={image.url}
                         alt={image.alt}
-                        width={400}
-                        height={300}
                         className="w-full h-48 object-cover"
                       />
                       {image.caption && (
@@ -103,7 +98,7 @@ export default function ProjectPage({ params }: PageProps) {
                   rel="noreferrer"
                   className="inline-block"
                 >
-                  <Image
+                  <img
                     src="/images/google-play-badge.png"
                     alt="Get it on Google Play"
                     width={160}
@@ -119,7 +114,7 @@ export default function ProjectPage({ params }: PageProps) {
                   rel="noreferrer"
                   className="inline-block"
                 >
-                  <Image
+                  <img
                     src="/images/app-store-badge.png"
                     alt="Download on the App Store"
                     width={160}

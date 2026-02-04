@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 const ShowcaseNavbar = () => {
@@ -31,11 +30,9 @@ xl:w-4/5
     "
     >
       <Link href="/">
-      <Image
+      <img
         src="/logo/logo.webp"
         alt="Xerato Logo"
-        width={1000}
-        height={1000}
         className="w-28"
       />
       </Link>

@@ -1,7 +1,6 @@
 import React from "react";
 import { ShootingStars } from "@/components/ui/shooting-stars";
 import { StarsBackground } from "@/components/ui/stars-background";
-import Image from "next/image";
 
 const caracteristicas = [
   {
@@ -79,10 +78,8 @@ export function ShootingStarsAndStarsBackgroundDemo() {
                         from-neutral-700 to-neutral-800 
                     font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50"
             >
-              <Image
+              <img
                 src={caracteristica.icon}
-                width={10000}
-                height={10000}
                 alt="icono"
                 className="w-8 h-8"
               />

@@ -9,7 +9,6 @@ import { WordPullUpDemo } from "@/components/demos/word-pull-up-demo";
 import BoxReveal from "@/components/magicui/box-reveal";
 import NumberTicker from "@/components/magicui/number-ticker";
 import { InfiniteMovingLogos } from "@/components/ui/infinite-moving-logos";
-import Image from "next/image";
 import Link from "next/link";
 import { PiCheckBold } from "react-icons/pi";
 import { Link as ScrollLink, Element } from "react-scroll";
@@ -259,10 +258,8 @@ export default function Home() {
                 key={service.title}
                 className="flex flex-col justify-between h-full space-y-4 text-center bg-gray-100 p-4 cursor-pointer hover:scale-105 transition-transform rounded-md"
               >
-                <Image
+                <img
                   src={service.icon}
-                  width={10000}
-                  height={10000}
                   className="object-contain bg-gray-100 p-4 w-full h-40 rounded-md"
                   alt="image"
                 />
@@ -284,18 +281,14 @@ export default function Home() {
             Nuestro{" "}
             <span className="text-blue-500 flex gap-x-1 items-center">
               {" "}
-              <Image
+              <img
                 src={"/icons/squiggle.svg"}
-                width={10000}
-                height={10000}
                 className="w-6"
                 alt="image"
               />
               Proceso
-              <Image
+              <img
                 src={"/icons/star.svg"}
-                width={10000}
-                height={10000}
                 className="w-6 mb-8"
                 alt="image"
               />
@@ -324,10 +317,8 @@ export default function Home() {
       {/*
       <section>
         <main className="md:flex items-center justify-center space-y-6 md:space-y-0 md:gap-x-20 xl:w-4/5 2xl:w-[68%] mx-auto px-6 md:px-0">
-          <Image
+          <img
             src={"/logo/logo.webp"}
-            width={10000}
-            height={10000}
             className=" md:w-1/3 rounded-md"
             alt="image"
           />
@@ -375,11 +366,9 @@ export default function Home() {
                 key={member.name}
                 className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
               >
-                <Image
+                <img
                   src={member.image}
                   alt={member.name}
-                  width={400}
-                  height={400}
                   className="w-full h-64 object-cover"
                 />
                 <div className="p-6">

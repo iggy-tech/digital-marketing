@@ -1,6 +1,5 @@
 import React from "react";
 
-import Image from "next/image";
 import Link from "next/link";
 
 function LetsMakeThingsHappenSection() {
@@ -40,7 +39,7 @@ function LetsMakeThingsHappenSection() {
         </Link>
       </div>
       <div className="absolute -top-8 right-8 hidden md:block">
-        <Image
+        <img
           src="/images/proposal_illustration.png"
           alt="ilustración de propuesta"
           width={300}

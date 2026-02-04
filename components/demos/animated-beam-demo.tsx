@@ -4,7 +4,6 @@ import React, { forwardRef, useRef } from "react";
 
 import { cn } from "@/lib/utils";
 import { AnimatedBeam } from "@/components/magicui/animated-beam";
-import Image from "next/image";
 import { PiFigmaLogo } from "react-icons/pi";
 
 const Circle = forwardRef<
@@ -57,10 +56,8 @@ export function AnimatedBeamMultipleOutputDemo({
             <Icons.googleDocs />
           </Circle>
           <Circle ref={div3Ref}>
-          <Image
+          <img
               src={"/logo/figma.png"}
-              width={10000}
-              height={10000}
               className="w-6 h-6"
               alt="image"
             />

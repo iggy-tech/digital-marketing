@@ -1,5 +1,4 @@
 import BlurFade from "@/components/magicui/blur-fade";
-import Image from "next/image";
 import Link from "next/link";
 import { works } from "@/data/works";
 
@@ -15,9 +14,7 @@ export function BlurFadeDemo() {
             className={`rounded-lg ${works[idx].background} p-4`}
           >
             <div className="flex flex-col h-full">
-              <Image
-                height={10000}
-                width={10000}
+              <img
                 className="h-5/6 w-full object-cover rounded-lg"
                 src={imageUrl}
                 alt={`${title} project screenshot`}
